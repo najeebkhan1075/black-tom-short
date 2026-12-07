@@ -14,3 +14,10 @@
   Stay inside $30/mo free credit, $0 paid.
 - Parent handles numbering/delivery/Drive ("3D 2k shorts",
   jibooooo1075@gmail.com) + title/hashtags file.
+- Fix rounds (stills all 10 shots, f_/g_): statue+freight into hook frame,
+  boat shrunk/shifted, dock platform (no standing on water), pushK per-shot
+  start frames (later cameras were collapsing to look point), fire/smoke
+  NOINK + smaller (no outlined balloons / screen-filling cone), shot7
+  memorial camera, analogy bookcase relocated to bank, inquiry tightened.
+- Audio verified: mix.wav 65.143 s exact, -14.0 LUFS, -1.2 dBTP (cues.md).
+- Modal schedule decorator REMOVED (external watchman driver only).

@@ -496,7 +496,7 @@ export class World {
       this.fire.visible=false; R.add(this.fire);
       for(let i=0;i<14;i++){
         const puff=mesh(new THREE.SphereGeometry(1.6+((i*41)%10)/5,12,10),
-          new THREE.MeshBasicMaterial({color:"#f4f1ea",transparent:true,opacity:0.5}),0,14,0);
+          new THREE.MeshBasicMaterial({color:"#f4f1ea",transparent:true,opacity:0.25}),0,14,0);
         puff.castShadow=false; puff.visible=false; puff.layers.set(NOINK); this.steamPuffs.push(puff); R.add(puff);
       }
       for(let i=0;i<10;i++){

@@ -269,10 +269,10 @@ const rescueFolk=(t:number,cam:CamInfo,out:Stage)=>{
   });
 };
 const kettleFolk=(t:number,cam:CamInfo,out:Stage)=>{
-  out.places.push(person(cam,{i:78,o:KID,okey:"kid"},-3.2,D0,-6,{side:false,mirror:false},{mode:"stand",expr:"neutral",blink:lidAt(t,78),look:0.5},{},0.72));
-  blob(out,-3.2,D0,-6,0.72);
-  out.places.push(person(cam,{i:77,o:PARENT,okey:"parent"},3.2,D0,-6,{side:false,mirror:false},{mode:"stand",expr:"neutral",blink:lidAt(t,77),look:-0.5},{},1));
-  blob(out,3.2,D0,-6,1);
+  out.places.push(person(cam,{i:78,o:KID,okey:"kid"},-3.2,D0,-9.5,{side:false,mirror:false},{mode:"stand",expr:"neutral",blink:lidAt(t,78),look:0.5},{},0.72));
+  blob(out,-3.2,D0,-9.5,0.72);
+  out.places.push(person(cam,{i:77,o:PARENT,okey:"parent"},3.2,D0,-9.5,{side:false,mirror:false},{mode:"stand",expr:"neutral",blink:lidAt(t,77),look:-0.5},{},1));
+  blob(out,3.2,D0,-9.5,1);
 };
 const memorialFolk=(t:number,cam:CamInfo,out:Stage)=>{
   [[-6,-11.5],[6,-11.5],[-2.5,-12.8],[3,-12.8]].forEach(([x,z],i)=>{
