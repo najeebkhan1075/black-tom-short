@@ -1,0 +1,119 @@
+{
+ "full_duration": 65.142708,
+ "sentence_sum_raw": 70.046374,
+ "scale": 0.9299940065420088,
+ "sentences": [
+  {
+   "sentence": "In nineteen sixteen, enemy agents blew up two million pounds of ammunition in New York Harbor, closing the Statue of Liberty's torch ever since.",
+   "start": 0.0,
+   "end": 6.574,
+   "duration": 6.574,
+   "words": 24
+  },
+  {
+   "sentence": "Black Tom, off Jersey City, was packed with shells for Britain and France.",
+   "start": 6.574,
+   "end": 10.089,
+   "duration": 3.515,
+   "words": 13
+  },
+  {
+   "sentence": "America was not in the First World War yet, but German saboteurs were already attacking supplies crossing the Atlantic.",
+   "start": 10.089,
+   "end": 15.561,
+   "duration": 5.472,
+   "words": 19
+  },
+  {
+   "sentence": "On the thirtieth of July, small fires appeared among freight cars and warehouses.",
+   "start": 15.561,
+   "end": 19.406,
+   "duration": 3.846,
+   "words": 13
+  },
+  {
+   "sentence": "Guards raised the alarm and firefighters rushed in, then realized what sat beside the flames.",
+   "start": 19.406,
+   "end": 23.638,
+   "duration": 4.232,
+   "words": 15
+  },
+  {
+   "sentence": "One barge alone carried fifty tons of TNT, plus hundreds of detonating fuses.",
+   "start": 23.638,
+   "end": 27.925,
+   "duration": 4.287,
+   "words": 13
+  },
+  {
+   "sentence": "At eight minutes past two, the harbor lit up like sunrise.",
+   "start": 27.925,
+   "end": 31.109,
+   "duration": 3.184,
+   "words": 11
+  },
+  {
+   "sentence": "The blast shook like a magnitude five point five earthquake, felt in Philadelphia.",
+   "start": 31.109,
+   "end": 35.203,
+   "duration": 4.094,
+   "words": 13
+  },
+  {
+   "sentence": "Windows shattered across Manhattan, and fragments struck the Statue of Liberty's skirt and torch.",
+   "start": 35.203,
+   "end": 39.765,
+   "duration": 4.562,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, only seven died, though over a hundred were injured.",
+   "start": 39.765,
+   "end": 42.757,
+   "duration": 2.992,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, warehouses, piers and over a hundred railroad cars were destroyed.",
+   "start": 42.757,
+   "end": 46.272,
+   "duration": 3.515,
+   "words": 11
+  },
+  {
+   "sentence": "Like storing a thunderstorm in a shed, then letting strangers in with matches.",
+   "start": 46.272,
+   "end": 50.311,
+   "duration": 4.039,
+   "words": 13
+  },
+  {
+   "sentence": "Investigators blamed German agents Kurt Jahnke and Lothar Witzke, with Michael Kristoff allegedly helping.",
+   "start": 50.311,
+   "end": 55.286,
+   "duration": 4.976,
+   "words": 14
+  },
+  {
+   "sentence": "Damage reached twenty million dollars; claims dragged on for decades.",
+   "start": 55.286,
+   "end": 58.691,
+   "duration": 3.405,
+   "words": 10
+  },
+  {
+   "sentence": "Today, visitors can still reach the Statue of Liberty's crown.",
+   "start": 58.691,
+   "end": 61.848,
+   "duration": 3.157,
+   "words": 10
+  },
+  {
+   "sentence": "But nobody has climbed into her torch since that night in nineteen sixteen.",
+   "start": 61.848,
+   "end": 65.143,
+   "duration": 3.295,
+   "words": 13
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "duration_s": 65.143,
+ "flash": [
+  193,
+  201
+ ],
+ "fps": 30,
+ "note": "1 hook harbor+statue golden, 2 depot freight+ship day, 3 night fires golden, 4 TNT barge guards, 5 blast+earthquake golden, 6 statue damage, 7 luckily/unluckily memorial wreck, 8 thunderstorm shed analogy, 9 investigators inquiry, 10 crown/torch callback golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 197
+  },
+  {
+   "id": 2,
+   "a": 197,
+   "b": 467
+  },
+  {
+   "id": 3,
+   "a": 467,
+   "b": 709
+  },
+  {
+   "id": 4,
+   "a": 709,
+   "b": 838
+  },
+  {
+   "id": 5,
+   "a": 838,
+   "b": 1056
+  },
+  {
+   "id": 6,
+   "a": 1056,
+   "b": 1193
+  },
+  {
+   "id": 7,
+   "a": 1193,
+   "b": 1388
+  },
+  {
+   "id": 8,
+   "a": 1388,
+   "b": 1509
+  },
+  {
+   "id": 9,
+   "a": 1509,
+   "b": 1761
+  },
+  {
+   "id": 10,
+   "a": 1761,
+   "b": 1955
+  }
+ ]
+}

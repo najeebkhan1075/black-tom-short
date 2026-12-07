@@ -1,0 +1,1082 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.117
+ },
+ {
+  "word": "nineteen",
+  "start": 0.157,
+  "end": 0.508
+ },
+ {
+  "word": "sixteen,",
+  "start": 0.548,
+  "end": 0.899
+ },
+ {
+  "word": "enemy",
+  "start": 0.939,
+  "end": 1.173
+ },
+ {
+  "word": "agents",
+  "start": 1.213,
+  "end": 1.486
+ },
+ {
+  "word": "blew",
+  "start": 1.526,
+  "end": 1.721
+ },
+ {
+  "word": "up",
+  "start": 1.761,
+  "end": 1.878
+ },
+ {
+  "word": "two",
+  "start": 1.918,
+  "end": 2.074
+ },
+ {
+  "word": "million",
+  "start": 2.114,
+  "end": 2.426
+ },
+ {
+  "word": "pounds",
+  "start": 2.466,
+  "end": 2.738
+ },
+ {
+  "word": "of",
+  "start": 2.778,
+  "end": 2.895
+ },
+ {
+  "word": "ammunition",
+  "start": 2.935,
+  "end": 3.364
+ },
+ {
+  "word": "in",
+  "start": 3.404,
+  "end": 3.521
+ },
+ {
+  "word": "New",
+  "start": 3.561,
+  "end": 3.717
+ },
+ {
+  "word": "York",
+  "start": 3.757,
+  "end": 3.952
+ },
+ {
+  "word": "Harbor,",
+  "start": 3.992,
+  "end": 4.304
+ },
+ {
+  "word": "closing",
+  "start": 4.344,
+  "end": 4.656
+ },
+ {
+  "word": "the",
+  "start": 4.696,
+  "end": 4.852
+ },
+ {
+  "word": "Statue",
+  "start": 4.892,
+  "end": 5.165
+ },
+ {
+  "word": "of",
+  "start": 5.205,
+  "end": 5.322
+ },
+ {
+  "word": "Liberty's",
+  "start": 5.362,
+  "end": 5.752
+ },
+ {
+  "word": "torch",
+  "start": 5.792,
+  "end": 6.026
+ },
+ {
+  "word": "ever",
+  "start": 6.066,
+  "end": 6.261
+ },
+ {
+  "word": "since.",
+  "start": 6.301,
+  "end": 6.574
+ },
+ {
+  "word": "Black",
+  "start": 6.574,
+  "end": 6.817
+ },
+ {
+  "word": "Tom,",
+  "start": 6.857,
+  "end": 7.059
+ },
+ {
+  "word": "off",
+  "start": 7.099,
+  "end": 7.261
+ },
+ {
+  "word": "Jersey",
+  "start": 7.301,
+  "end": 7.584
+ },
+ {
+  "word": "City,",
+  "start": 7.624,
+  "end": 7.867
+ },
+ {
+  "word": "was",
+  "start": 7.907,
+  "end": 8.069
+ },
+ {
+  "word": "packed",
+  "start": 8.109,
+  "end": 8.392
+ },
+ {
+  "word": "with",
+  "start": 8.432,
+  "end": 8.634
+ },
+ {
+  "word": "shells",
+  "start": 8.674,
+  "end": 8.958
+ },
+ {
+  "word": "for",
+  "start": 8.998,
+  "end": 9.16
+ },
+ {
+  "word": "Britain",
+  "start": 9.2,
+  "end": 9.523
+ },
+ {
+  "word": "and",
+  "start": 9.563,
+  "end": 9.725
+ },
+ {
+  "word": "France.",
+  "start": 9.765,
+  "end": 10.089
+ },
+ {
+  "word": "America",
+  "start": 10.089,
+  "end": 10.406
+ },
+ {
+  "word": "was",
+  "start": 10.446,
+  "end": 10.604
+ },
+ {
+  "word": "not",
+  "start": 10.644,
+  "end": 10.802
+ },
+ {
+  "word": "in",
+  "start": 10.842,
+  "end": 10.961
+ },
+ {
+  "word": "the",
+  "start": 11.001,
+  "end": 11.16
+ },
+ {
+  "word": "First",
+  "start": 11.2,
+  "end": 11.437
+ },
+ {
+  "word": "World",
+  "start": 11.477,
+  "end": 11.715
+ },
+ {
+  "word": "War",
+  "start": 11.755,
+  "end": 11.913
+ },
+ {
+  "word": "yet,",
+  "start": 11.953,
+  "end": 12.151
+ },
+ {
+  "word": "but",
+  "start": 12.191,
+  "end": 12.35
+ },
+ {
+  "word": "German",
+  "start": 12.39,
+  "end": 12.667
+ },
+ {
+  "word": "saboteurs",
+  "start": 12.707,
+  "end": 13.103
+ },
+ {
+  "word": "were",
+  "start": 13.143,
+  "end": 13.341
+ },
+ {
+  "word": "already",
+  "start": 13.381,
+  "end": 13.697
+ },
+ {
+  "word": "attacking",
+  "start": 13.737,
+  "end": 14.133
+ },
+ {
+  "word": "supplies",
+  "start": 14.173,
+  "end": 14.53
+ },
+ {
+  "word": "crossing",
+  "start": 14.57,
+  "end": 14.926
+ },
+ {
+  "word": "the",
+  "start": 14.966,
+  "end": 15.125
+ },
+ {
+  "word": "Atlantic.",
+  "start": 15.165,
+  "end": 15.561
+ },
+ {
+  "word": "On",
+  "start": 15.561,
+  "end": 15.684
+ },
+ {
+  "word": "the",
+  "start": 15.724,
+  "end": 15.888
+ },
+ {
+  "word": "thirtieth",
+  "start": 15.928,
+  "end": 16.338
+ },
+ {
+  "word": "of",
+  "start": 16.378,
+  "end": 16.501
+ },
+ {
+  "word": "July,",
+  "start": 16.541,
+  "end": 16.788
+ },
+ {
+  "word": "small",
+  "start": 16.828,
+  "end": 17.074
+ },
+ {
+  "word": "fires",
+  "start": 17.114,
+  "end": 17.36
+ },
+ {
+  "word": "appeared",
+  "start": 17.4,
+  "end": 17.77
+ },
+ {
+  "word": "among",
+  "start": 17.81,
+  "end": 18.056
+ },
+ {
+  "word": "freight",
+  "start": 18.096,
+  "end": 18.424
+ },
+ {
+  "word": "cars",
+  "start": 18.464,
+  "end": 18.67
+ },
+ {
+  "word": "and",
+  "start": 18.71,
+  "end": 18.874
+ },
+ {
+  "word": "warehouses.",
+  "start": 18.914,
+  "end": 19.406
+ },
+ {
+  "word": "Guards",
+  "start": 19.406,
+  "end": 19.68
+ },
+ {
+  "word": "raised",
+  "start": 19.72,
+  "end": 19.993
+ },
+ {
+  "word": "the",
+  "start": 20.033,
+  "end": 20.189
+ },
+ {
+  "word": "alarm",
+  "start": 20.229,
+  "end": 20.464
+ },
+ {
+  "word": "and",
+  "start": 20.504,
+  "end": 20.66
+ },
+ {
+  "word": "firefighters",
+  "start": 20.7,
+  "end": 21.208
+ },
+ {
+  "word": "rushed",
+  "start": 21.248,
+  "end": 21.521
+ },
+ {
+  "word": "in,",
+  "start": 21.561,
+  "end": 21.717
+ },
+ {
+  "word": "then",
+  "start": 21.757,
+  "end": 21.953
+ },
+ {
+  "word": "realized",
+  "start": 21.993,
+  "end": 22.344
+ },
+ {
+  "word": "what",
+  "start": 22.384,
+  "end": 22.58
+ },
+ {
+  "word": "sat",
+  "start": 22.62,
+  "end": 22.776
+ },
+ {
+  "word": "beside",
+  "start": 22.816,
+  "end": 23.089
+ },
+ {
+  "word": "the",
+  "start": 23.129,
+  "end": 23.285
+ },
+ {
+  "word": "flames.",
+  "start": 23.325,
+  "end": 23.638
+ },
+ {
+  "word": "One",
+  "start": 23.638,
+  "end": 23.833
+ },
+ {
+  "word": "barge",
+  "start": 23.873,
+  "end": 24.166
+ },
+ {
+  "word": "alone",
+  "start": 24.206,
+  "end": 24.499
+ },
+ {
+  "word": "carried",
+  "start": 24.539,
+  "end": 24.929
+ },
+ {
+  "word": "fifty",
+  "start": 24.969,
+  "end": 25.262
+ },
+ {
+  "word": "tons",
+  "start": 25.302,
+  "end": 25.546
+ },
+ {
+  "word": "of",
+  "start": 25.586,
+  "end": 25.732
+ },
+ {
+  "word": "TNT,",
+  "start": 25.772,
+  "end": 26.016
+ },
+ {
+  "word": "plus",
+  "start": 26.056,
+  "end": 26.3
+ },
+ {
+  "word": "hundreds",
+  "start": 26.34,
+  "end": 26.78
+ },
+ {
+  "word": "of",
+  "start": 26.82,
+  "end": 26.966
+ },
+ {
+  "word": "detonating",
+  "start": 27.006,
+  "end": 27.543
+ },
+ {
+  "word": "fuses.",
+  "start": 27.583,
+  "end": 27.925
+ },
+ {
+  "word": "At",
+  "start": 27.925,
+  "end": 28.066
+ },
+ {
+  "word": "eight",
+  "start": 28.106,
+  "end": 28.389
+ },
+ {
+  "word": "minutes",
+  "start": 28.429,
+  "end": 28.807
+ },
+ {
+  "word": "past",
+  "start": 28.847,
+  "end": 29.083
+ },
+ {
+  "word": "two,",
+  "start": 29.123,
+  "end": 29.359
+ },
+ {
+  "word": "the",
+  "start": 29.399,
+  "end": 29.588
+ },
+ {
+  "word": "harbor",
+  "start": 29.628,
+  "end": 29.958
+ },
+ {
+  "word": "lit",
+  "start": 29.998,
+  "end": 30.187
+ },
+ {
+  "word": "up",
+  "start": 30.227,
+  "end": 30.368
+ },
+ {
+  "word": "like",
+  "start": 30.408,
+  "end": 30.644
+ },
+ {
+  "word": "sunrise.",
+  "start": 30.684,
+  "end": 31.109
+ },
+ {
+  "word": "The",
+  "start": 31.109,
+  "end": 31.283
+ },
+ {
+  "word": "blast",
+  "start": 31.323,
+  "end": 31.584
+ },
+ {
+  "word": "shook",
+  "start": 31.624,
+  "end": 31.886
+ },
+ {
+  "word": "like",
+  "start": 31.926,
+  "end": 32.143
+ },
+ {
+  "word": "a",
+  "start": 32.183,
+  "end": 32.27
+ },
+ {
+  "word": "magnitude",
+  "start": 32.31,
+  "end": 32.746
+ },
+ {
+  "word": "five",
+  "start": 32.786,
+  "end": 33.004
+ },
+ {
+  "word": "point",
+  "start": 33.044,
+  "end": 33.305
+ },
+ {
+  "word": "five",
+  "start": 33.345,
+  "end": 33.563
+ },
+ {
+  "word": "earthquake,",
+  "start": 33.603,
+  "end": 34.125
+ },
+ {
+  "word": "felt",
+  "start": 34.165,
+  "end": 34.383
+ },
+ {
+  "word": "in",
+  "start": 34.423,
+  "end": 34.553
+ },
+ {
+  "word": "Philadelphia.",
+  "start": 34.593,
+  "end": 35.203
+ },
+ {
+  "word": "Windows",
+  "start": 35.203,
+  "end": 35.533
+ },
+ {
+  "word": "shattered",
+  "start": 35.573,
+  "end": 35.985
+ },
+ {
+  "word": "across",
+  "start": 36.025,
+  "end": 36.314
+ },
+ {
+  "word": "Manhattan,",
+  "start": 36.354,
+  "end": 36.808
+ },
+ {
+  "word": "and",
+  "start": 36.848,
+  "end": 37.013
+ },
+ {
+  "word": "fragments",
+  "start": 37.053,
+  "end": 37.465
+ },
+ {
+  "word": "struck",
+  "start": 37.505,
+  "end": 37.794
+ },
+ {
+  "word": "the",
+  "start": 37.834,
+  "end": 37.999
+ },
+ {
+  "word": "Statue",
+  "start": 38.039,
+  "end": 38.328
+ },
+ {
+  "word": "of",
+  "start": 38.368,
+  "end": 38.491
+ },
+ {
+  "word": "Liberty's",
+  "start": 38.531,
+  "end": 38.944
+ },
+ {
+  "word": "skirt",
+  "start": 38.984,
+  "end": 39.231
+ },
+ {
+  "word": "and",
+  "start": 39.271,
+  "end": 39.436
+ },
+ {
+  "word": "torch.",
+  "start": 39.476,
+  "end": 39.765
+ },
+ {
+  "word": "Luckily,",
+  "start": 39.765,
+  "end": 40.147
+ },
+ {
+  "word": "only",
+  "start": 40.187,
+  "end": 40.399
+ },
+ {
+  "word": "seven",
+  "start": 40.439,
+  "end": 40.694
+ },
+ {
+  "word": "died,",
+  "start": 40.734,
+  "end": 40.989
+ },
+ {
+  "word": "though",
+  "start": 41.029,
+  "end": 41.326
+ },
+ {
+  "word": "over",
+  "start": 41.366,
+  "end": 41.578
+ },
+ {
+  "word": "a",
+  "start": 41.618,
+  "end": 41.703
+ },
+ {
+  "word": "hundred",
+  "start": 41.743,
+  "end": 42.082
+ },
+ {
+  "word": "were",
+  "start": 42.122,
+  "end": 42.335
+ },
+ {
+  "word": "injured.",
+  "start": 42.375,
+  "end": 42.757
+ },
+ {
+  "word": "Unluckily,",
+  "start": 42.757,
+  "end": 43.196
+ },
+ {
+  "word": "warehouses,",
+  "start": 43.236,
+  "end": 43.715
+ },
+ {
+  "word": "piers",
+  "start": 43.755,
+  "end": 43.995
+ },
+ {
+  "word": "and",
+  "start": 44.035,
+  "end": 44.195
+ },
+ {
+  "word": "over",
+  "start": 44.235,
+  "end": 44.434
+ },
+ {
+  "word": "a",
+  "start": 44.474,
+  "end": 44.554
+ },
+ {
+  "word": "hundred",
+  "start": 44.594,
+  "end": 44.914
+ },
+ {
+  "word": "railroad",
+  "start": 44.954,
+  "end": 45.313
+ },
+ {
+  "word": "cars",
+  "start": 45.353,
+  "end": 45.553
+ },
+ {
+  "word": "were",
+  "start": 45.593,
+  "end": 45.793
+ },
+ {
+  "word": "destroyed.",
+  "start": 45.833,
+  "end": 46.272
+ },
+ {
+  "word": "Like",
+  "start": 46.272,
+  "end": 46.497
+ },
+ {
+  "word": "storing",
+  "start": 46.537,
+  "end": 46.897
+ },
+ {
+  "word": "a",
+  "start": 46.937,
+  "end": 47.028
+ },
+ {
+  "word": "thunderstorm",
+  "start": 47.068,
+  "end": 47.653
+ },
+ {
+  "word": "in",
+  "start": 47.693,
+  "end": 47.828
+ },
+ {
+  "word": "a",
+  "start": 47.868,
+  "end": 47.958
+ },
+ {
+  "word": "shed,",
+  "start": 47.998,
+  "end": 48.269
+ },
+ {
+  "word": "then",
+  "start": 48.309,
+  "end": 48.534
+ },
+ {
+  "word": "letting",
+  "start": 48.574,
+  "end": 48.934
+ },
+ {
+  "word": "strangers",
+  "start": 48.974,
+  "end": 49.425
+ },
+ {
+  "word": "in",
+  "start": 49.465,
+  "end": 49.6
+ },
+ {
+  "word": "with",
+  "start": 49.64,
+  "end": 49.865
+ },
+ {
+  "word": "matches.",
+  "start": 49.905,
+  "end": 50.311
+ },
+ {
+  "word": "Investigators",
+  "start": 50.311,
+  "end": 50.894
+ },
+ {
+  "word": "blamed",
+  "start": 50.934,
+  "end": 51.225
+ },
+ {
+  "word": "German",
+  "start": 51.265,
+  "end": 51.556
+ },
+ {
+  "word": "agents",
+  "start": 51.596,
+  "end": 51.888
+ },
+ {
+  "word": "Kurt",
+  "start": 51.928,
+  "end": 52.136
+ },
+ {
+  "word": "Jahnke",
+  "start": 52.176,
+  "end": 52.468
+ },
+ {
+  "word": "and",
+  "start": 52.508,
+  "end": 52.674
+ },
+ {
+  "word": "Lothar",
+  "start": 52.714,
+  "end": 53.006
+ },
+ {
+  "word": "Witzke,",
+  "start": 53.046,
+  "end": 53.379
+ },
+ {
+  "word": "with",
+  "start": 53.419,
+  "end": 53.627
+ },
+ {
+  "word": "Michael",
+  "start": 53.667,
+  "end": 54.0
+ },
+ {
+  "word": "Kristoff",
+  "start": 54.04,
+  "end": 54.415
+ },
+ {
+  "word": "allegedly",
+  "start": 54.455,
+  "end": 54.871
+ },
+ {
+  "word": "helping.",
+  "start": 54.911,
+  "end": 55.286
+ },
+ {
+  "word": "Damage",
+  "start": 55.286,
+  "end": 55.591
+ },
+ {
+  "word": "reached",
+  "start": 55.631,
+  "end": 55.979
+ },
+ {
+  "word": "twenty",
+  "start": 56.019,
+  "end": 56.323
+ },
+ {
+  "word": "million",
+  "start": 56.363,
+  "end": 56.711
+ },
+ {
+  "word": "dollars;",
+  "start": 56.751,
+  "end": 57.143
+ },
+ {
+  "word": "claims",
+  "start": 57.183,
+  "end": 57.487
+ },
+ {
+  "word": "dragged",
+  "start": 57.527,
+  "end": 57.875
+ },
+ {
+  "word": "on",
+  "start": 57.915,
+  "end": 58.046
+ },
+ {
+  "word": "for",
+  "start": 58.086,
+  "end": 58.26
+ },
+ {
+  "word": "decades.",
+  "start": 58.3,
+  "end": 58.691
+ },
+ {
+  "word": "Today,",
+  "start": 58.691,
+  "end": 59.002
+ },
+ {
+  "word": "visitors",
+  "start": 59.042,
+  "end": 59.441
+ },
+ {
+  "word": "can",
+  "start": 59.481,
+  "end": 59.659
+ },
+ {
+  "word": "still",
+  "start": 59.699,
+  "end": 59.965
+ },
+ {
+  "word": "reach",
+  "start": 60.005,
+  "end": 60.272
+ },
+ {
+  "word": "the",
+  "start": 60.312,
+  "end": 60.489
+ },
+ {
+  "word": "Statue",
+  "start": 60.529,
+  "end": 60.84
+ },
+ {
+  "word": "of",
+  "start": 60.88,
+  "end": 61.013
+ },
+ {
+  "word": "Liberty's",
+  "start": 61.053,
+  "end": 61.497
+ },
+ {
+  "word": "crown.",
+  "start": 61.537,
+  "end": 61.848
+ },
+ {
+  "word": "But",
+  "start": 61.848,
+  "end": 61.996
+ },
+ {
+  "word": "nobody",
+  "start": 62.036,
+  "end": 62.295
+ },
+ {
+  "word": "has",
+  "start": 62.335,
+  "end": 62.484
+ },
+ {
+  "word": "climbed",
+  "start": 62.524,
+  "end": 62.82
+ },
+ {
+  "word": "into",
+  "start": 62.86,
+  "end": 63.045
+ },
+ {
+  "word": "her",
+  "start": 63.085,
+  "end": 63.233
+ },
+ {
+  "word": "torch",
+  "start": 63.273,
+  "end": 63.495
+ },
+ {
+  "word": "since",
+  "start": 63.535,
+  "end": 63.758
+ },
+ {
+  "word": "that",
+  "start": 63.798,
+  "end": 63.983
+ },
+ {
+  "word": "night",
+  "start": 64.023,
+  "end": 64.245
+ },
+ {
+  "word": "in",
+  "start": 64.285,
+  "end": 64.396
+ },
+ {
+  "word": "nineteen",
+  "start": 64.436,
+  "end": 64.769
+ },
+ {
+  "word": "sixteen.",
+  "start": 64.809,
+  "end": 65.143
+ }
+]
